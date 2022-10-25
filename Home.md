@@ -1,3 +1,32 @@
-Welcome to the artwarp wiki!
+# ARTwarp 
 
-Website: https://synergy.st-andrews.ac.uk/soundanalysis/
+ARTwarp is a MATLAB-based programme for the automated categorisation of tonal
+animal sounds. It has been tested successfully for bottlenose dolphin whistles
+and killer whale calls, but will be applicable to any sound that can be
+described by frequency contours.
+
+ARTWarp code has been run successfully using MATLAB 2016a and 2016b. Later
+MATLAB releases are not currently supported.
+
+## Installing MATLAB and running ARTwarp
+
+1. Install MATLAB (We recommend R2016b), with the minimal set of toolboxes including 
+- Audio System
+- DSP System
+- Neural Network
+- Signal Processing
+- Statistics and Machine Learning
+
+2. Get the ARTwarp code. You can make a clone of the [ARTwarp repository](https://github.com/dolphin-acoustics-vip/artwarp) using Git, or download the latest codebase [here](https://github.com/vmjanik/artwarp) by clicking on the green "Code" button and then on "Download ZIP", and extracting the donwloaded zip file. We will assume that after that you will have a directory called `ARTwarp`, containing files `README.md`, `ARTwarp_csv.m`, and other files.
+
+3. To prepare the data for the analysis, place a directory with the data files (which may be in `.csv` or `.ctr` format) inside the `ARTwarp` directory.
+
+4. Start MATLAB. Click the button with a folder and a green arrow located under the "File" horizontal bar in the top left corner, and select the `ARTwarp` directory you have cloned or extracted. This will set the current directory to `ARTwarp`, and will display the list of files in this directory in the left panel.
+
+5. In the MATLAB command window (located in the bottom part of the MATLAB window), type `ARTwarp_csv` and press the "Enter" key. The ARTwarp window should appear.
+
+6. In the ARTwarp window, open the "File" menu in the top left corner and then one of the two "Load Frequency Contours" items depending on the data format, then select the directory with the data files.
+
+7. Now select "Analyze" -> "Run Categorisation" to feed the neural net with data. After confirming categorisation parameters, you will be able to see whistles being put into groups or be reclassified. Each neuron represents a whistle category/group (which sort of represents the average of all whistles under that group). You can see details about the current whistle being processed and iteration count as you run the categorisation.  ARTwarp goes through multiple iterations (their number varies). In addition to the GUI windows, at the same time ARTwarp displays the iteration number and number of whistles analysed in the command window. It saves the results at the end of each iteration, and will stops automatically when the process will finish, i.e. there will be no whistle that gets recategorised (moved into another group). 
+
+8. After that, you can select "Analyze" -> "Plot Categorisation" to see the different whistle groups/categories that ARTwarp comes up with.
