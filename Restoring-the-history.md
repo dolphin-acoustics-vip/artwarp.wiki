@@ -7,7 +7,7 @@ ARTwarp_2019-01-11
 ARTwarp_2021-10-01
 ```
 
-Then, an empty repository was created on GitHub at https://github.com/alex-konovalov/artwarp.git.
+Then, an empty repository was created on GitHub at https://github.com/olexandr-konovalov/artwarp.git.
 
 After that, the following script was run:
 ```
@@ -20,7 +20,7 @@ mkdir artwarp
 # initialise the repository
 cd artwarp
 git init
-git remote add origin https://github.com/alex-konovalov/artwarp.git 
+git remote add origin https://github.com/olexandr-konovalov/artwarp.git 
 cd ..
 
 reldate=2003-11-25
