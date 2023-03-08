@@ -19,12 +19,20 @@ MATLAB releases are not currently supported.
 
 3. Deecke, V. B. & Janik, V. M. 2006. Automated categorization of bioacoustic signals: Avoiding perceptual pitfalls. Journal of the Acoustical Society of America, 119, 645-653. https://doi.org/10.1121/1.2139067
 
-Contacts & Further Details:
+## Authors
 
 - [Volker Deecke](https://www.cumbria.ac.uk/study/academic-staff/all-staff-members/volker-deecke.php)
 
 - [Vincent Janik](http://www.smru.st-andrews.ac.uk/person/vj/)
 
+with contributions by
+
+- [Julie Oswald](https://www.st-andrews.ac.uk/biology/people/jno)
+
+- Members of the [Dolphin Acoustics Vertically Integrated Project
+  at the University of St Andrews](https://dolphinacoustics.wp.st-andrews.ac.uk)
+
+- Wendi Fellner
 
 ## Installing MATLAB and running ARTwarp
 
