@@ -34,6 +34,12 @@ with contributions by
 
 - Wendi Fellner
 
+
+## Downloads
+
+To download the latest official release of ARTWarp, go to its [GitHub releases page](https://github.com/dolphin-acoustics-vip/artwarp/releases).
+
+
 ## Installing MATLAB and running ARTwarp
 
 1. Install MATLAB (We recommend R2016b), with the minimal set of toolboxes including 
@@ -43,7 +49,7 @@ with contributions by
 - Signal Processing
 - Statistics and Machine Learning
 
-2. Get the ARTwarp code. You can make a clone of the [ARTwarp repository](https://github.com/dolphin-acoustics-vip/artwarp) using Git, or download the latest codebase [here](https://github.com/vmjanik/artwarp) by clicking on the green "Code" button and then on "Download ZIP", and extracting the donwloaded zip file. We will assume that after that you will have a directory called `ARTwarp`, containing files `README.md`, `ARTwarp_csv.m`, and other files.
+2. Get the archive with the ARTwarp release as explained in the "Downloads" above. We will assume that after its unpacking you have a directory called `ARTwarp`, containing files `README.md`, `LICENSE`, and other files.
 
 3. To prepare the data for the analysis, place a directory with the data files (which may be in `.csv` or `.ctr` format) inside the `ARTwarp` directory.
 
