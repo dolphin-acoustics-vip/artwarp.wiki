@@ -12,9 +12,6 @@ similarity with an Adaptive Resonance Theory (ART) neural network to group sound
 into different categories. The programme provides categorisation details, as well 
 as a reference contour representing the typical frequency shape of each category.
 
-ARTWarp code has been run successfully using MATLAB 2016a and 2016b. Later
-MATLAB releases are not currently supported.
-
 1. Buck, J. R. & Tyack, P. L. 1993. A quantitative measure of similarity for Tursiops truncatus signature whistles. Journal of the Acoustical Society of America, 94, 2497-2506. https://doi.org/10.1121/1.407385 
 
 2. Deecke, V. B., Ford, J. K. B. & Spong, P. 1999. Quantifying complex patterns of bioacoustic variation: Use of a neural network to compare killer whale (Orcinus orca) dialects. Journal of the Acoustical Society of America, 105, 2499-2507. https://doi.org/10.1121/1.426853 
@@ -44,7 +41,7 @@ To download the latest official release of ARTWarp, go to its [GitHub releases p
 
 ## Installing MATLAB and running ARTwarp
 
-1. Install MATLAB (We recommend R2016b), with the minimal set of toolboxes including 
+1. Install MATLAB, with the minimal set of toolboxes including 
 - Audio System
 - DSP System
 - Neural Network
